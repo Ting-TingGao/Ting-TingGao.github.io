@@ -90,11 +90,13 @@
   sel_order: 1
   link: "https://doi.org/10.1038/s43588-022-00217-0"
 
-# ---- Submitted ----
+# ---- Accepted ----
 - title: "Simultaneous Inference of Network Structure and Dynamics: How Much Data is Needed?"
   authors: "Y.-T. Sun, <strong>T.-T. Gao</strong>*, G. Yan*"
-  venue: "Under review"
-  year: 2025
-  status: review
+  venue: "Physical Review X"
+  year: 2026
+  details: "accepted"
+  status: published
   selected: true
   sel_order: 4
+  link: "https://journals.aps.org/prx/accepted/10.1103/lx3y-38hg"
